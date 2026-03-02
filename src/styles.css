@@ -1,0 +1,23 @@
+:root {
+  --surface-bg: #ffffff;
+  --surface-inverted: #181819;
+  --surface-bright: #f0f0f0;
+  --foreground-default: #181819;
+  --foreground-inverted: #ffffff;
+  --foreground-subtle: #37363b;
+  --border-default: #e3e3e3;
+  --border-subtle: #f8f8f8;
+  --interactive-surface: #f0f0f0;
+  --success: #16a34a;
+  --success-dark: #15803d;
+}
+
+[style*="--surface-bg"] { background-color: var(--surface-bg); }
+[style*="--surface-inverted"] { background-color: var(--surface-inverted); }
+[style*="--surface-bright"] { background-color: var(--surface-bright); }
+[style*="--foreground-default"] { color: var(--foreground-default); }
+[style*="--foreground-inverted"] { color: var(--foreground-inverted); }
+[style*="--foreground-subtle"] { color: var(--foreground-subtle); }
+[style*="--border-default"] { border-color: var(--border-default); }
+[style*="--border-subtle"] { border-color: var(--border-subtle); }
+[style*="--interactive-surface"] { background-color: var(--interactive-surface); }
